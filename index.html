@@ -3,22 +3,138 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Webpage</title>
+  <title>Surviving on 6 Bars of Battery</title>
   <style>
     body {
-      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
-      max-width: 650px;
-      margin: 60px auto;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 720px;
+      margin: 40px auto;
       padding: 0 20px;
-      line-height: 1.6;
-      background-color: #f9f9f9;
+      line-height: 1.7;
+      background-color: #f4f7f6;
       color: #222;
     }
-    h1 { color: #0055ff; }
+    header {
+      background: #0077b6;
+      color: white;
+      padding: 35px 30px;
+      border-radius: 14px;
+      margin-bottom: 30px;
+      box-shadow: 0 6px 15px rgba(0, 119, 182, 0.2);
+    }
+    header h1 {
+      margin: 0 0 10px 0;
+      font-size: 2rem;
+    }
+    header p {
+      margin: 0;
+      opacity: 0.9;
+      font-size: 1.1rem;
+    }
+    .card {
+      background: white;
+      padding: 25px 30px;
+      border-radius: 12px;
+      margin-bottom: 24px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    }
+    h2 {
+      color: #023e8a;
+      margin-top: 0;
+    }
+    .battery-bar {
+      background: #e0e0e0;
+      border-radius: 8px;
+      padding: 6px;
+      display: flex;
+      gap: 4px;
+      margin: 15px 0;
+    }
+    .bar-active {
+      height: 22px;
+      flex: 1;
+      background: #2ec4b6;
+      border-radius: 4px;
+    }
+    .bar-dead {
+      height: 22px;
+      flex: 1;
+      background: #ccc;
+      border-radius: 4px;
+      opacity: 0.4;
+    }
+    .stats {
+      font-family: monospace;
+      background: #1d1e22;
+      color: #4ade80;
+      padding: 15px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+    footer {
+      text-align: center;
+      color: #666;
+      font-size: 0.9rem;
+      margin-top: 40px;
+    }
   </style>
 </head>
 <body>
-  <h1>Welcome to my site!</h1>
-  <p>This is my very first webpage hosted on GitHub Pages.</p>
+
+  <header>
+    <h1>⚡ Living Life 48 Miles at a Time</h1>
+    <p>A totally normal, unhinged appreciation page for decade-old electric cars.</p>
+  </header>
+
+  <div class="card">
+    <h2>The "Guess-O-Meter" Experience</h2>
+    <p>
+      Modern EV drivers complain about only getting 300 miles of range. Meanwhile, driving a 10-year-old Nissan Leaf is an extreme sport where the dashboard range estimate is basically a random number generator.
+    </p>
+    <p>
+      Start the car? <strong>64 miles!</strong> Turn on the windscreen wipers? <strong>49 miles.</strong> Think about using the heater in December? <strong>14 miles and a prayer.</strong>
+    </p>
+
+    <p><strong>Current Battery Health (6 out of 12 bars remaining):</strong></p>
+    <div class="battery-bar" title="Half the battery has retired to Florida">
+      <div class="bar-active"></div>
+      <div class="bar-active"></div>
+      <div class="bar-active"></div>
+      <div class="bar-active"></div>
+      <div class="bar-active"></div>
+      <div class="bar-active"></div>
+      <div class="bar-dead"></div>
+      <div class="bar-dead"></div>
+      <div class="bar-dead"></div>
+      <div class="bar-dead"></div>
+      <div class="bar-dead"></div>
+      <div class="bar-dead"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Why Old EVs Are Unironically Brilliant</h2>
+    <ul>
+      <li><strong>Zero road tax &amp; dirt-cheap running costs:</strong> Charging it overnight costs less than a meal deal.</li>
+      <li><strong>CHAdeMO charger roulette:</strong> Showing up to a motorway service station hoping the single 2014 CHAdeMO plug hasn't been broken since the Olympics.</li>
+      <li><strong>Instant torque:</strong> Still beats boy racers off the traffic lights from 0 to 30 mph before running out of breath at 55.</li>
+      <li><strong>Built like a tank:</strong> No oil changes, no clutch, no exhaust—just vibes, brake pads, and a tiny 12V battery that dies if you look at it wrong.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Live Trip Computer</h2>
+    <div class="stats">
+      &gt; DESTINATION: Tesco Extra (3.2 miles away)<br>
+      &gt; CABIN HEATER: OFF (Wearing 3 coats &amp; gloves)<br>
+      &gt; ECO MODE: PERMANENTLY LOCKED ON<br>
+      &gt; STATUS: We will make it there. Probably.
+    </div>
+  </div>
+
+  <footer>
+    <p>Hosted on GitHub Pages • Powered by lithium-ion nostalgia &amp; an 18x18cm profile picture.</p>
+  </footer>
+
 </body>
 </html>
